@@ -1,0 +1,6 @@
+homepage: "https://roasaurus.com"
+documentation: "https://roasaurus.com/help/integrations/google-tag-manager"
+versions:
+  # Latest version
+  - sha: fe356ebdd434fc567669cd9d5832e4235f3a5b64
+    changeNotes: "Initial release."
